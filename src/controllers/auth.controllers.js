@@ -5,7 +5,7 @@ import Email from "../utils/Email.js";
 import jwt from "jsonwebtoken";
 async function isRegisterd(req, res) {
   try {
-    // console.log("Abhishek")
+    // console.log("Shivtej")
     let { email } = req.body;
     if (!email)
       return res.status(400).json(new ApiError(101, "Email not present"));
